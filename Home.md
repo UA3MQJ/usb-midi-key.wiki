@@ -1,4 +1,4 @@
-# UDB MIDI Key
+# USB MIDI Key
 
 STM32F103 board based USB MIDI key device. The MCU STM32 is equipped with USB hardware. It has a low cost:
 
